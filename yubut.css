@@ -1,0 +1,8 @@
+.navbar ul{list-style-type:none; background-color:#e0c9a6; padding:0px;margin:0px;overflow:hidden;}
+.navbar a {color:White; text-decoration:none;display:block;padding:15px;}
+.navbar a:hover {background-color:D8AB74;}
+.navbar ul{list-style-type:none; background-color:#e0c9a6; padding:0px;margin:0px;overflow:hidden;}
+.navbar li {float:left;}
+.navbar li {float:left;}
+.navbar2 a {color:White; text-decoration:none;display:flex;padding:15px;flex-direction:column;}
+.navbar2 a:hover {background-color:D8AB74;}
